@@ -1,0 +1,21 @@
+{
+  "name": "@safetnsr/mcp-tracer",
+  "version": "0.1.0",
+  "description": "wireshark for MCP — intercept, log, and visualize every tool call your agent makes",
+  "bin": { "mcp-tracer": "dist/cli.js" },
+  "main": "./dist/cli.js",
+  "files": ["dist/", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "tsc",
+    "test": "tsc -p tsconfig.test.json && node --test build/tests/*.test.js",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "keywords": ["mcp", "ai", "agents", "tracing", "observability", "cli"],
+  "author": "safetnsr",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}

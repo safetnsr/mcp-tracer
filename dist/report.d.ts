@@ -1,0 +1,10 @@
+import type { LogEntry, ToolStats, ReportResult } from './types.js';
+export declare function getMostRecentSession(): string | null;
+export declare function resolveSessionPath(sessionId?: string): string | null;
+export declare function aggregateEntries(entries: LogEntry[]): Promise<ToolStats[]>;
+export declare function readEntries(filePath: string): Promise<LogEntry[]>;
+export declare function formatBytes(bytes: number): string;
+export declare function formatMs(ms: number): string;
+export declare function renderTable(stats: ToolStats[]): string;
+export declare function buildReport(filePath: string, sessionId: string): Promise<ReportResult>;
+export declare function runReport(sessionArg?: string, jsonOutput?: boolean): Promise<void>;

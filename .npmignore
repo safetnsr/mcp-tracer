@@ -1,0 +1,6 @@
+src/
+tests/
+build/
+tsconfig*.json
+.git/
+*.jsonl
